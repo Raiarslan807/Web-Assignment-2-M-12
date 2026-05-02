@@ -1,0 +1,182 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Segoe UI', Tahoma, sans-serif;
+  background: linear-gradient(to right, #eef2f7, #f8fafc);
+  color: #121416;
+  line-height: 1.7;
+}
+
+header {
+  background: linear-gradient(135deg, #1e3a8a, #2563eb);
+  color: white;
+  text-align: center;
+  padding: 40px 20px;
+}
+
+header h1 {
+  font-size: 2.2rem;
+}
+
+header h3 {
+  font-weight: 400;
+  opacity: 0.9;
+}
+
+nav {
+  background: #ffffff;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.08);
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+}
+
+nav ul {
+  display: flex;
+  justify-content: center;
+  list-style: none;
+  gap: 25px;
+  padding: 15px;
+  flex-wrap: wrap;
+}
+
+nav a {
+  text-decoration: none;
+  color: #1e3a8a;
+  font-weight: 600;
+  padding: 8px 14px;
+  transition: 0.3s;
+}
+
+nav a:hover {
+  background: #2563eb;
+  color: white;
+  border-radius: 6px;
+}
+
+section {
+  max-width: 1000px;
+  margin: 40px auto;
+  padding: 25px;
+  background: white;
+  border-radius: 12px;
+  box-shadow: 0 6px 20px rgba(0,0,0,0.08);
+}
+
+h2 {
+  color: #1e3a8a;
+  margin-bottom: 12px;
+  border-left: 5px solid #2563eb;
+  padding-left: 10px;
+}
+
+h3 {
+  margin-top: 10px;
+  color: #374151;
+}
+
+p {
+  margin-bottom: 12px;
+  font-size: 15px;
+}
+
+ul, ol {
+  margin-left: 25px;
+  margin-top: 10px;
+}
+
+li {
+  margin-bottom: 6px;
+}
+
+article {
+  margin-bottom: 25px;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 15px;
+  overflow-x: auto;
+}
+
+table, th, td {
+  border: 1px solid #ddd;
+}
+
+th {
+  background: #2563eb;
+  color: white;
+  padding: 12px;
+  text-align: center;
+}
+
+td {
+  padding: 10px;
+  text-align: center;
+}
+
+tr:nth-child(even) {
+  background: #f9fafb;
+}
+
+
+img {
+  max-width: 100%;
+  border-radius: 8px;
+  margin-top: 10px;
+}
+
+iframe {
+  max-width: 100%;
+  border-radius: 8px;
+  margin: 10px 0;
+}
+
+
+table tr td {
+  vertical-align: top;
+}
+
+
+hr {
+  border: none;
+  height: 1px;
+  background: #e5e7eb;
+  margin: 20px 0;
+}
+
+
+footer {
+  background: #1e3a8a;
+  color: white;
+  text-align: center;
+  padding: 20px;
+  margin-top: 40px;
+  font-size: 14px;
+}
+
+
+@media (max-width: 768px) {
+  nav ul {
+    flex-direction: column;
+    gap: 10px;
+  }
+
+  section {
+    margin: 20px;
+  }
+
+  table tr {
+    display: block;
+  }
+
+  table td {
+    display: block;
+    width: 100%;
+  }
+}
